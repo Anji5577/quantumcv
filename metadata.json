@@ -1,0 +1,7 @@
+{
+  "name": "QuantumCV",
+  "description": "An application demonstrating real-time person tracking and analysis, simulating Quantum Neural Networks (QNNs) and Quantum Federated Learning concepts using Gemini and a live webcam feed.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
